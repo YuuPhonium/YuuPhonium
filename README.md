@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/YuuPhonium/YuuPhonium/main/assets/uji.png" alt="YuuPhonium · 宇治暮色里，黄前久美子和久石奏抱着上低音号，望向亮起的灯火">
+  <img width="100%" src="https://raw.githubusercontent.com/YuuPhonium/YuuPhonium/main/assets/uji-dusk.png" alt="YuuPhonium · 宇治暮色里，黄前久美子和久石奏抱着上低音号，望向亮起的灯火">
 </p>
 
 <p align="center">
