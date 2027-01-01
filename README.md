@@ -1,3 +1,3 @@
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/YuuPhonium/YuuPhonium/main/assets/uji-dusk.png" alt="黄前久美子和久石奏，宇治川的傍晚">
+  <img width="100%" src="https://raw.githubusercontent.com/YuuPhonium/YuuPhonium/main/assets/uji-bridge.svg" alt="黄前久美子和久石奏在宇治桥上">
 </p>
